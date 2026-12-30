@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Albert Maynegra — Consultoria i formació organitzativa i comercial</title>
 <meta name="description" content="Consultor i formador per a pimes i projectes d'emprenedoria: vendes, organització i persones. Des d'un projecte integral fins a una sessió puntual.">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="alternate" hreflang="ca" href="index.html">
 <link rel="alternate" hreflang="es" href="es.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,7 +69,7 @@
   .top .wrap{
     display:flex;
     justify-content:space-between;
-    align-items:baseline;
+    align-items:center;
     border-bottom:1px solid var(--line);
     padding-bottom:20px;
   }
@@ -407,13 +408,31 @@
   .method{
     margin-top:44px; max-width:var(--measure); color:var(--ink-soft);
   }
+
+  /* brand */
+  .brand{display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit;}
+  .brand-mark{height:48px; width:auto; display:block;}
+  .brand-rule{width:2px; height:42px; background:var(--green); border-radius:1px;}
+  .brand-name{display:flex; flex-direction:column; font-weight:800; font-size:1.2rem; line-height:1; letter-spacing:-0.02em;}
+  .brand-name span:first-child{color:var(--green);}
+  .brand-name span:last-child{color:var(--teal-bright); margin-top:2px;}
+  .brand:focus-visible{outline:2px solid var(--red); outline-offset:6px; border-radius:2px;}
+  @media (max-width:560px){
+    .brand-mark{height:40px;} .brand-rule{height:34px;} .brand-name{font-size:1.05rem;}
+  }
+  .footer-row{display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;}
+  .footer-logo{width:300px; max-width:100%; height:auto; display:block;}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <div class="mark">Albert Maynegra</div>
+    <a class="brand" href="#" aria-label="Albert Maynegra">
+      <img class="brand-mark" src="logo-marca.svg" alt="" width="50" height="48">
+      <span class="brand-rule" aria-hidden="true"></span>
+      <span class="brand-name"><span>Albert</span><span>Maynegra</span></span>
+    </a>
     <nav>
       <a href="#reptes">Els reptes</a>
       <a href="#que-ofereixo">Què ofereixo</a>
@@ -556,8 +575,9 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    © 2026 Albert Maynegra Laguarda
+  <div class="wrap footer-row">
+    <img class="footer-logo" src="logo-complet-ca.svg" alt="Albert Maynegra — Consultoria i formació per a pimes" width="3179" height="1060">
+    <span>© 2026 Albert Maynegra Laguarda</span>
   </div>
 </footer>
 
